@@ -63,9 +63,11 @@ st.header("Top 5 states purchasing silver are:")
 df_sort = df1.sort_values(by="Silver_Purchased_kg", ascending=False)
 st.write(df_sort.head(5))
 
-# for i in df1:
-#     if df1["Silver_Purchased_kg"] == df_sort["Silver_Purchased_kg"]:
-#         st.write(df1)
 
+st.header("Karnatka monthly silver sales")
 
-
+df2 = pd.DataFrame(
+    [["jan", 100], ["feb", 100], ["mar", 100], ["jan", 100], ["jan", 100], ["jan", 100], ["jan", 100], ["jan", 100]],
+    columns=["Month", "Monthly Sales"]
+)
+st.write(df2)
